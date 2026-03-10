@@ -1,0 +1,55 @@
+#BOW
+Epoch [1/5] | Step  500 | Loss: 1.0378 | Acc: 65.62%
+Epoch [1/5] | Step 1000 | Loss: 1.3292 | Acc: 40.62%
+Epoch [1/5] | Step 1500 | Loss: 1.1288 | Acc: 59.38%
+--- Epoch 1 完成, 平均 Loss: 1.2140, 平均 Accuracy: 0.5253 ---
+--- Epoch 1 完成,验证集准确率: 53.28% ---
+Epoch [2/5] | Step  500 | Loss: 0.9911 | Acc: 67.19%
+Epoch [2/5] | Step 1000 | Loss: 1.1749 | Acc: 56.25%
+Epoch [2/5] | Step 1500 | Loss: 1.0977 | Acc: 57.81%
+--- Epoch 2 完成, 平均 Loss: 1.1614, 平均 Accuracy: 0.5408 ---
+--- Epoch 2 完成,验证集准确率: 54.39% ---
+Epoch [3/5] | Step  500 | Loss: 1.2652 | Acc: 48.44%
+Epoch [3/5] | Step 1000 | Loss: 1.1258 | Acc: 56.25%
+Epoch [3/5] | Step 1500 | Loss: 1.0895 | Acc: 59.38%
+--- Epoch 3 完成, 平均 Loss: 1.1343, 平均 Accuracy: 0.5499 ---
+--- Epoch 3 完成,验证集准确率: 55.01% ---
+Epoch [4/5] | Step  500 | Loss: 1.0430 | Acc: 57.81%
+Epoch [4/5] | Step 1000 | Loss: 0.9907 | Acc: 60.94%
+Epoch [4/5] | Step 1500 | Loss: 1.0995 | Acc: 57.81%
+--- Epoch 4 完成, 平均 Loss: 1.1133, 平均 Accuracy: 0.5568 ---
+--- Epoch 4 完成,验证集准确率: 55.88% ---
+Epoch [5/5] | Step  500 | Loss: 1.0466 | Acc: 57.81%
+Epoch [5/5] | Step 1000 | Loss: 0.9302 | Acc: 64.06%
+Epoch [5/5] | Step 1500 | Loss: 1.1962 | Acc: 48.44%
+--- Epoch 5 完成, 平均 Loss: 1.0962, 平均 Accuracy: 0.5642 ---
+--- Epoch 5 完成,验证集准确率: 56.25% ---
+最终测试集准确率: 55.91%
+
+#N-grams
+Epoch [1/5] | Step  500 | Loss: 1.0723 | Acc: 68.75%
+Epoch [1/5] | Step 1000 | Loss: 1.1045 | Acc: 60.94%
+Epoch [1/5] | Step 1500 | Loss: 1.1971 | Acc: 51.56%
+--- Epoch 1 完成, 平均 Loss: 1.2077, 平均 Accuracy: 0.5281 ---
+--- Epoch 1 完成,验证集准确率: 53.96% ---
+Epoch [2/5] | Step  500 | Loss: 0.8926 | Acc: 67.19%
+Epoch [2/5] | Step 1000 | Loss: 1.0503 | Acc: 62.50%
+Epoch [2/5] | Step 1500 | Loss: 1.1249 | Acc: 57.81%
+--- Epoch 2 完成, 平均 Loss: 1.1407, 平均 Accuracy: 0.5510 ---
+--- Epoch 2 完成,验证集准确率: 55.52% ---
+Epoch [3/5] | Step  500 | Loss: 1.2509 | Acc: 50.00%
+Epoch [3/5] | Step 1000 | Loss: 1.0026 | Acc: 59.38%
+Epoch [3/5] | Step 1500 | Loss: 1.1219 | Acc: 57.81%
+--- Epoch 3 完成, 平均 Loss: 1.1030, 平均 Accuracy: 0.5655 ---
+--- Epoch 3 完成,验证集准确率: 55.97% ---
+Epoch [4/5] | Step  500 | Loss: 1.0773 | Acc: 54.69%
+Epoch [4/5] | Step 1000 | Loss: 1.0447 | Acc: 62.50%
+Epoch [4/5] | Step 1500 | Loss: 1.2259 | Acc: 48.44%
+--- Epoch 4 完成, 平均 Loss: 1.0737, 平均 Accuracy: 0.5767 ---
+--- Epoch 4 完成,验证集准确率: 57.13% ---
+Epoch [5/5] | Step  500 | Loss: 0.9718 | Acc: 59.38%
+Epoch [5/5] | Step 1000 | Loss: 1.1872 | Acc: 53.12%
+Epoch [5/5] | Step 1500 | Loss: 1.0788 | Acc: 60.94%
+--- Epoch 5 完成, 平均 Loss: 1.0495, 平均 Accuracy: 0.5865 ---
+--- Epoch 5 完成,验证集准确率: 57.33% ---
+最终测试集准确率: 57.15%
